@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Testing out report">
+	<test name="The boolean works">
+		<classes>
+			<class name="report.test.DemoA"></class>
+			<class name="report.test.DemoB"></class>
+		</classes>
+	</test>
+</suite>
